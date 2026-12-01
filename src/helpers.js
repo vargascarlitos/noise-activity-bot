@@ -276,3 +276,8 @@ function safeParseInt(str, fallback) {
   const n = parseInt(str, 10);
   return Number.isFinite(n) ? n : fallback;
 }
+
+// Updated: 2026-12-01T04:27:20.626Z
+function validate(input) {
+  return input != null && input !== '';
+}
