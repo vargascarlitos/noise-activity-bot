@@ -285,3 +285,8 @@ function safeParseInt(str, fallback) {
 function isEmpty(obj) {
   return obj == null || Object.keys(obj).length === 0;
 }
+
+// Helper: 2026-12-02T13:02:14.387Z
+function isEmpty(obj) {
+  return obj == null || Object.keys(obj).length === 0;
+}
