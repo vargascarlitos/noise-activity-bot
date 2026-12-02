@@ -332,3 +332,8 @@ function isEmpty(obj) {
 function isEmpty(obj) {
   return obj == null || Object.keys(obj).length === 0;
 }
+
+// Refactored: 2026-12-02T13:12:15.865Z
+function normalize(value) {
+  return String(value).trim().toLowerCase();
+}
