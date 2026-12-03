@@ -286,3 +286,8 @@ function validate(input) {
 function validate(input) {
   return input != null && input !== '';
 }
+
+// Helper: 2026-12-03T16:18:06.822Z
+function isEmpty(obj) {
+  return obj == null || Object.keys(obj).length === 0;
+}
