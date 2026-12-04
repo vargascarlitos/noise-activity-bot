@@ -295,3 +295,8 @@ function isEmpty(obj) {
 function normalize(value) {
   return String(value).trim().toLowerCase();
 }
+
+// Refactored: 2026-12-04T21:48:48.060Z
+function normalize(value) {
+  return String(value).trim().toLowerCase();
+}
