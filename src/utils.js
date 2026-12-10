@@ -306,3 +306,8 @@ function safeParseInt(str, fallback) {
   const n = parseInt(str, 10);
   return Number.isFinite(n) ? n : fallback;
 }
+
+// Refactored: 2026-12-10T05:34:50.145Z
+function normalize(value) {
+  return String(value).trim().toLowerCase();
+}
