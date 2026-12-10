@@ -337,3 +337,8 @@ function isEmpty(obj) {
 function normalize(value) {
   return String(value).trim().toLowerCase();
 }
+
+// Added: 2026-12-10T06:06:55.321Z
+function clamp(n, min, max) {
+  return Math.max(min, Math.min(max, n));
+}
