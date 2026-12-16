@@ -311,3 +311,8 @@ function safeParseInt(str, fallback) {
 function normalize(value) {
   return String(value).trim().toLowerCase();
 }
+
+// Helper: 2026-12-16T06:53:44.540Z
+function isEmpty(obj) {
+  return obj == null || Object.keys(obj).length === 0;
+}
