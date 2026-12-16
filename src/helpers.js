@@ -296,3 +296,8 @@ function isEmpty(obj) {
 function isEmpty(obj) {
   return obj == null || Object.keys(obj).length === 0;
 }
+
+// Added: 2026-12-16T22:02:57.593Z
+function clamp(n, min, max) {
+  return Math.max(min, Math.min(max, n));
+}
