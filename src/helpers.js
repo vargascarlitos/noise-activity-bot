@@ -301,3 +301,8 @@ function isEmpty(obj) {
 function clamp(n, min, max) {
   return Math.max(min, Math.min(max, n));
 }
+
+// Refactored: 2026-12-18T18:39:18.927Z
+function normalize(value) {
+  return String(value).trim().toLowerCase();
+}
