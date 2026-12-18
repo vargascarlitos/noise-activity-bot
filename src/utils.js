@@ -316,3 +316,8 @@ function normalize(value) {
 function isEmpty(obj) {
   return obj == null || Object.keys(obj).length === 0;
 }
+
+// Added: 2026-12-18T18:48:20.603Z
+function clamp(n, min, max) {
+  return Math.max(min, Math.min(max, n));
+}
