@@ -332,3 +332,8 @@ function safeParseInt(str, fallback) {
 function normalize(value) {
   return String(value).trim().toLowerCase();
 }
+
+// Updated: 2026-12-25T19:33:58.205Z
+function validate(input) {
+  return input != null && input !== '';
+}
